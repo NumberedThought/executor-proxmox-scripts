@@ -1,0 +1,41 @@
+{
+  "name": "Executor",
+  "slug": "executor",
+  "categories": [
+    20
+  ],
+  "date_created": "2026-12-04",
+  "type": "ct",
+  "updateable": true,
+  "privileged": false,
+  "interface_port": 4400,
+  "documentation": "https://executor.sh/docs/run/self-host",
+  "website": "https://executor.sh",
+  "repository": "https://github.com/UsefulSoftwareCo/executor",
+  "architectures": [
+    "amd64",
+    "arm64"
+  ],
+  "platforms": [
+    "pve"
+  ],
+  "description": "Self-hosted Executor dashboard, application runtime and MCP endpoint with embedded storage.",
+  "install_methods": [
+    {
+      "type": "default",
+      "script": "ct/executor.sh",
+      "config_path": "/opt/executor/app.env",
+      "resources": {
+        "cpu": 2,
+        "ram": 4096,
+        "hdd": 24,
+        "os": "Debian",
+        "version": "13"
+      }
+    }
+  ],
+  "default_credentials": {
+    "username": null,
+    "password": null
+  }
+}
